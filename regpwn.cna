@@ -100,5 +100,6 @@ Examples:
   regpwn \"cmd.exe /c C:\\Programdata\\payload.exe\"
   regpwn C:\\Programdata\\payload.exe SYSTEM\\CurrentControlSet\\Services\\msiserver ImagePath
   regpwn C:\\evil.dll SYSTEM\\CurrentControlSet\\Services\\SomeService\\Parameters ServiceDll
-"
+",
+"bof"
 );
